@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>القرآن الكريم — تحميل التطبيق</title>
 <meta name="description" content="مصحف كامل وتفسير ومواقيت صلاة وأذكار.">
 <meta name="theme-color" content="#F7F2EB">
@@ -46,8 +49,8 @@ h2:before{content:"";width:4px;height:19px;border-radius:2px;background:var(--go
 /* slider */
 .slider{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:12px var(--pad) 14px;margin-inline:calc(-1 * var(--pad));scroll-padding-inline:var(--pad)}
 .slider::-webkit-scrollbar{display:none}
-.slide{flex:0 0 85%;scroll-snap-align:center;margin:0}
-.shot{height:420px;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px rgba(74,53,39,.11)}
+.slide{flex:0 0 72%;scroll-snap-align:center;margin:0}
+.shot{height:300px;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px rgba(74,53,39,.11)}
 .shot img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}
 .slide figcaption{text-align:center;font-size:13px;color:var(--ink2);margin-top:11px;line-height:1.5}
 .dots{display:flex;gap:6px;justify-content:center;margin-top:16px}
@@ -55,8 +58,7 @@ h2:before{content:"";width:4px;height:19px;border-radius:2px;background:var(--go
 .dot.on{width:18px;background:var(--gold)}
 
 /* themes */
-.themeshot{max-width:78%;margin:0 auto}
-.themeshot .shot{height:500px}
+.themeshot{max-width:100%;margin:0 auto}
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 0}
 .chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13.5px;color:#4B3A2C;box-shadow:0 2px 6px rgba(74,53,39,.04)}
 .hint{text-align:center;color:var(--ink2);font-size:13px;margin:16px 0 0;line-height:1.7}
@@ -108,7 +110,7 @@ footer{text-align:center;color:#8B7767;font-size:12.5px;margin-top:26px}
       <figure class="slide"><div class="shot"><img src="images/s06-adhkar.webp" alt="الأذكار" width="430" height="932" decoding="async"></div><figcaption>الأذكار</figcaption></figure>
       <figure class="slide"><div class="shot"><img src="images/s07-tasbih.webp" alt="المسبحة" width="430" height="932" decoding="async"></div><figcaption>المسبحة</figcaption></figure>
       <figure class="slide"><div class="shot"><img src="images/s08-names.webp" alt="أسماء الله الحسنى" width="430" height="932" decoding="async"></div><figcaption>أسماء الله الحسنى</figcaption></figure>
-      <figure class="slide"><div class="shot"><img src="images/s09-qibla.webp" alt="القبلة" width="430" height="470" decoding="async"></div><figcaption>القبلة</figcaption></figure>
+      <figure class="slide"><div class="shot"><img src="images/s09-qibla.webp" alt="القبلة" width="430" height="416" decoding="async"></div><figcaption>القبلة</figcaption></figure>
       <figure class="slide"><div class="shot"><img src="images/s10-tafsir.webp" alt="التفسير" width="430" height="932" decoding="async"></div><figcaption>التفسير</figcaption></figure>
       </div>
       <div class="dots" id="dots"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
@@ -116,7 +118,7 @@ footer{text-align:center;color:#8B7767;font-size:12.5px;margin-top:26px}
 
     <section id="themes">
       <h2>الواجهات</h2>
-      <div class="themeshot"><div class="shot"><img src="images/themes.webp" alt="شاشة الثيمات في التطبيق" width="430" height="665" decoding="async"></div></div>
+      <div class="themeshot"><div class="shot"><img src="images/themes.webp" alt="شاشة الثيمات في التطبيق" width="430" height="300" decoding="async"></div></div>
       <div class="chips"><span>كريمي</span><span>نبيتي وذهبي</span><span>بنفسجي</span><span>أخضر وذهبي</span><span>أزرق ليلي</span><span>تركوازي</span><span>أسود ونحاسي</span></div>
       <p class="hint">وفيه ٧ كمان — ١٤ واجهة، والاختيار بيتحفظ لوحده.</p>
     </section>
