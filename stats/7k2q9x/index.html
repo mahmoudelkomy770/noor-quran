@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>عدد التحميلات</title>
+<meta name="theme-color" content="#F7F2EB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect x='2' y='2' width='92' height='92' rx='22' fill='%23FBF7F0' stroke='%23C9A227' stroke-width='3'/%3E%3Cpath d='M48 30c-5-4-11-5-17-5v38c6 0 12 1 17 5 5-4 11-5 17-5V25c-6 0-12 1-17 5z' fill='none' stroke='%234A3527' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M48 30v38' stroke='%234A3527' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F2EB;--card:#fff;--ink:#2C211A;--ink2:#6F5C4C;--gold:#C9A227;--brown:#4A3527;--line:#EBE0D1;--soft:#FCF6E7;--pad:20px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:30px var(--pad) 40px}
+
+/* رأس الصفحة */
+.head{text-align:center;padding:4px 0 0}
+.mark{width:76px;height:76px;display:block;margin:0 auto 14px;filter:drop-shadow(0 8px 18px rgba(74,53,39,.12))}
+h1{font-family:'Amiri',serif;font-size:30px;line-height:1.3;margin:0;font-weight:700}
+
+/* الكارت الكبير */
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px 20px 22px;margin-top:24px;box-shadow:0 12px 30px rgba(74,53,39,.08);text-align:center}
+.label{font-size:17px;font-weight:700;color:var(--ink2);letter-spacing:0}
+.label:after{content:"";display:block;width:38px;height:4px;border-radius:2px;background:var(--gold);margin:10px auto 0}
+.num{font-family:'Tajawal',sans-serif;font-weight:800;font-size:clamp(84px,30vw,124px);line-height:1.05;color:var(--brown);margin:14px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.num.small{font-size:clamp(56px,18vw,80px)}
+.unit{font-size:15px;color:var(--ink2)}
+.status{font-size:13.5px;color:#9A6B12;background:#FDF6E3;border:1px solid #EFDFB4;border-radius:12px;padding:8px 12px;margin:14px 0 0;display:none}
+.status.on{display:block}
+
+/* كارت المعلومات */
+.info{background:var(--soft);border:1px solid #EEDFB8;border-radius:20px;padding:6px 18px;margin-top:16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #EEDFB8}
+.row:last-child{border-bottom:0}
+.k{font-size:15px;color:var(--ink2);font-weight:500}
+.v{font-size:16.5px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;text-align:left}
+.dot{display:inline-block;width:8px;height:8px;border-radius:4px;background:#3E9C57;margin-inline-end:7px;vertical-align:1px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ملاحظة */
+.note{font-size:13px;line-height:1.85;color:#5C4A3B;margin:22px 2px 0;text-align:center}
+.note b{color:var(--ink);font-weight:700}
+
+/* زر التحديث */
+.refresh{display:block;width:100%;min-height:54px;margin-top:22px;background:var(--brown);color:#fff;border:0;border-radius:17px;font-family:inherit;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(74,53,39,.16);transition:background .15s ease,transform .1s ease}
+.refresh:hover{background:#3B2A1F}
+.refresh:active{transform:scale(.99)}
+.refresh[disabled]{opacity:.55;cursor:default}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <svg class="mark" viewBox="0 0 96 96" aria-hidden="true">
+      <rect x="2" y="2" width="92" height="92" rx="22" fill="#FBF7F0" stroke="#C9A227" stroke-width="3"/>
+      <path d="M48 30c-5-4-11-5-17-5v38c6 0 12 1 17 5 5-4 11-5 17-5V25c-6 0-12 1-17 5z" fill="none" stroke="#4A3527" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M48 30v38" stroke="#4A3527" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <h1>القرآن الكريم</h1>
+  </div>
+
+  <div class="card">
+    <div class="label">عدد التحميلات</div>
+    <div class="num" id="num">—</div>
+    <div class="unit" id="unit">مرة تحميل</div>
+    <p class="status" id="status"></p>
+  </div>
+
+  <div class="info">
+    <div class="row">
+      <span class="k">آخر تحديث للرقم</span>
+      <span class="v" id="when">—</span>
+    </div>
+    <div class="row">
+      <span class="k">بيتحدث لوحده</span>
+      <span class="v"><span class="dot"></span>كل دقيقتين</span>
+    </div>
+  </div>
+
+  <button class="refresh" id="btn" type="button">حدّث الرقم دلوقتي</button>
+
+  <p class="note">الرقم ده بيعد <b>مرات تحميل ملف التطبيق</b> من لينك التحميل، مش مرات التثبيت على الموبايلات، ومش بيعرف مين اللي حمّل.</p>
+
+</div>
+
+<script>
+(function(){
+  var REPO = 'mahmoudelkomy770/noor-quran';
+  var API  = 'https://api.github.com/repos/' + REPO + '/releases?per_page=100';
+  var FILE = 'quran.apk';
+  var KEY  = 'noor_dl_last';
+  var REFRESH_MS = 120000; // دقيقتين
+
+  var elNum = document.getElementById('num');
+  var elWhen = document.getElementById('when');
+  var elStatus = document.getElementById('status');
+  var btn = document.getElementById('btn');
+  var busy = false;
+
+  function fmt(n){
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function timeText(d){
+    var t = d.toLocaleTimeString('ar-EG-u-nu-latn', {hour:'numeric', minute:'numeric'});
+    var day = d.toLocaleDateString('ar-EG-u-nu-latn', {weekday:'long', day:'numeric', month:'long'});
+    return t + ' · ' + day;
+  }
+  function paint(n, small){
+    elNum.textContent = fmt(n);
+    elNum.classList.toggle('small', !!small);
+  }
+  function showStatus(msg){
+    if(!msg){ elStatus.className = 'status'; elStatus.textContent = ''; return; }
+    elStatus.className = 'status on';
+    elStatus.textContent = msg;
+  }
+  function save(n, ts){
+    try{ localStorage.setItem(KEY, JSON.stringify({n:n, ts:ts})); }catch(e){}
+  }
+  function load(){
+    try{ var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if(s && typeof s.n === 'number') return s; }catch(e){}
+    return null;
+  }
+
+  // اعرض آخر رقم محفوظ فورًا لحد ما يجيب الجديد
+  var cached = load();
+  if(cached){
+    paint(cached.n, cached.n >= 1000);
+    elWhen.textContent = timeText(new Date(cached.ts));
+  }
+
+  function fetchCount(){
+    if(busy) return;
+    busy = true;
+    btn.disabled = true;
+    showStatus('');
+
+    fetch(API, {cache:'no-store', headers:{'Accept':'application/vnd.github+json'}})
+      .then(function(r){
+        if(!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function(releases){
+        if(!Array.isArray(releases)) throw new Error('bad data');
+        var total = 0, found = false;
+        releases.forEach(function(rel){
+          var assets = rel.assets || [];
+          var exact = assets.filter(function(a){ return a.name === FILE; });
+          var pick = exact.length ? exact : assets.filter(function(a){ return /\.apk$/i.test(a.name); });
+          if(pick.length){
+            found = true;
+            pick.forEach(function(a){ total += (a.download_count || 0); });
+          }
+        });
+        if(!found) throw new Error('no apk');
+
+        var now = Date.now();
+        paint(total, total >= 1000);
+        elWhen.textContent = timeText(new Date(now));
+        save(total, now);
+        showStatus('');
+      })
+      .catch(function(){
+        var last = load();
+        if(last){
+          showStatus('مش قادر أجيب الرقم دلوقتي — اللي فوق آخر رقم معروف');
+        } else {
+          elNum.textContent = '—';
+          elWhen.textContent = 'مش متاح دلوقتي';
+          showStatus('مش قادر أجيب الرقم دلوقتي، جرّب زر التحديث');
+        }
+      })
+      .then(function(){
+        busy = false;
+        btn.disabled = false;
+      });
+  }
+
+  btn.addEventListener('click', fetchCount);
+
+  // حدّث لما يرجع للصفحة
+  document.addEventListener('visibilitychange', function(){
+    if(document.visibilityState === 'visible') fetchCount();
+  });
+
+  fetchCount();
+  setInterval(fetchCount, REFRESH_MS);
+})();
+</script>
+</body>
+</html>
